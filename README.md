@@ -1,4 +1,4 @@
-# Floating-waste-cleaner-# 🌊 Floating Waste Cleaner for Water Bodies
+# Floating Waste Cleaner for Water Bodies
 
 > **Team HydroBotix** · Problem Statement **EW25** · Theme: *Environment, Water and Waste*
 > Built during the 24-hour Hardware Hackathon at **KPR Institute of Engineering and Technology**, Coimbatore (2026)
