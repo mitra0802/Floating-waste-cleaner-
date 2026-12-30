@@ -5,14 +5,14 @@
 
 A low-cost floating prototype that **removes plastic bottles, wrappers and other light debris from the surface of lakes and rivers**, stopping waste before it clogs the water. It moves on dual paddle wheels, steers without a rudder, and lifts waste with an inclined mesh conveyor, all controlled with just **three switches**.
 
-![Prototype](images/prototype.png)
+![Prototype](prototype.png)
 
 | | |
 | --- | --- |
 | 🎥 **Demo video** | [Watch on Google Drive](https://drive.google.com/file/d/1_uyXeBkN8sVXD32FoAo2rm8h2ib51ygB/view?usp=drivesdk) |
-| 📄 **Project report** | [`docs/Hydrobotix_Project_Report.pdf`](docs/Hydrobotix_Project_Report.pdf) |
-| 🧰 **Bill of materials** | [`hardware/BOM.md`](hardware/BOM.md) |
-| 🔌 **Build & operation guide** | [`hardware/BUILD_GUIDE.md`](hardware/BUILD_GUIDE.md) |
+| 📄 **Project report** | [`docs/Hydrobotix_Project_Report.pdf`](Hydrobotix_Project_Report.pdf) |
+| 🧰 **Bill of materials** | [`hardware/BOM.md`](BOM.md) |
+| 🔌 **Build & operation guide** | [`hardware/BUILD_GUIDE.md`](BUILD_GUIDE.md) |
 
 ---
 
@@ -28,7 +28,7 @@ A simple, buildable, affordable surface cleaner that works in three stages:
 2. **Lift**: an inclined, motorized mesh conveyor scoops waste off the surface.
 3. **Collect**: debris is carried up the chute into a collection area while water drains back through the mesh.
 
-![Workflow](images/workflow.png)
+![Workflow](workflow.png)
 
 ## Key features
 
@@ -40,7 +40,7 @@ A simple, buildable, affordable surface cleaner that works in three stages:
 
 ## How it works
 
-![Block diagram](images/block-diagram.png)
+![Block diagram](block-diagram.png)
 
 | Switch | Controls |
 | --- | --- |
@@ -50,7 +50,7 @@ A simple, buildable, affordable surface cleaner that works in three stages:
 
 ### Differential paddle steering
 
-![Steering](images/differential-steering.png)
+![Steering](differential-steering.png)
 
 | Switch 1 (Left) | Switch 2 (Right) | Movement |
 | --- | --- | --- |
@@ -78,14 +78,14 @@ Built and demonstrated during the 24-hour hackathon. The functional results:
 
 | | |
 | --- | --- |
-| ![Close-up of the prototype](images/prototype-closeup.png) | ![Prototype with presentation setup](images/setup-with-block-diagram.png) |
+| ![Close-up of the prototype](prototype-closeup.png) | ![Prototype with presentation setup](setup-with-block-diagram.png) |
 | **Close-up:** inclined mesh conveyor, yellow BO gear motors, paddle wheel, collection tray and bottle float | **Hackathon setup:** prototype with the 3-switch control and battery holder, shown with the system block diagram and project slides |
 
 ## Demonstration & presentation
 
 | Event | Details |
 | --- | --- |
-| Hardware Hackathon, KPR Institute of Engineering and Technology | Prototype built and presented to faculty on 5 December 2026 (24-hour hackathon); photographs and discussion documented in the [project report](docs/Hydrobotix_Project_Report.pdf) (Chapter 4) |
+| Hardware Hackathon, KPR Institute of Engineering and Technology | Prototype built and presented to faculty on 5 December 2026 (24-hour hackathon); photographs and discussion documented in the [project report](Hydrobotix_Project_Report.pdf) (Chapter 4) |
 | Mini project evaluation | Report submitted for mini project evaluation (Department of ECE) |
 
 ## Scope and limitations
